@@ -20,6 +20,7 @@ C:\Users\12647\.workbuddy\skills\my-skill-a   →  D:\collaborative project\skil
 
 | skill | 用途 | 运行前提 | 备注 |
 |---|---|---|---|
+| `cangjie-skill` | 拆书：把书 / 长视频蒸馏成一组可执行技能 | 无脚本依赖，纯指令 | 2.5.0；蒸馏产出的技能实体也放本仓库 |
 | `find-skills` | 搜技能市场 | 无 | — |
 | `zw-summary` | 视频/播客 → 结构化中文总结（B站/YouTube/X/抖音/小宇宙） | `ego-browser` CLI + Python(yt-dlp) + ffmpeg | 取数链路改造成本机版，见 `zw-summary/adapters/README.md`；**X 的搜索页不可用，只能喂单条链接** |
 
