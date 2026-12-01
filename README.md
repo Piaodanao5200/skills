@@ -22,6 +22,7 @@ C:\Users\12647\.workbuddy\skills\my-skill-a   →  D:\collaborative project\skil
 |---|---|---|---|
 | `cangjie-skill` | 拆书：把书 / 长视频蒸馏成一组可执行技能 | 无脚本依赖，纯指令 | 2.5.0；蒸馏产出的技能实体也放本仓库 |
 | `find-skills` | 搜技能市场 | 无 | — |
+| `quarkclouddrive` | 夸克网盘：上传/下载、分享转存、搜索、批量重命名与整理、AI 助手 | Node 18+；需授权（本地令牌） | 官方包 1.0.26；**不要跑 `install.sh`**（会从服务器重下并覆盖），令牌在 `deepseek/config.json` 已 gitignore |
 | `zw-summary` | 视频/播客 → 结构化中文总结（B站/YouTube/X/抖音/小宇宙） | `ego-browser` CLI + Python(yt-dlp) + ffmpeg | 取数链路改造成本机版，见 `zw-summary/adapters/README.md`；**X 的搜索页不可用，只能喂单条链接** |
 
 新增 skill 后在这一行表里补一行——别人挂进来第一件事就是看这张表。

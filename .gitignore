@@ -13,3 +13,9 @@ desktop.ini
 # 脚本运行日志
 *.log
 _*.log
+
+# 夸克网盘 skill：令牌与运行产物绝不入库
+quarkclouddrive/deepseek/
+quarkclouddrive/**/config.json
+quarkclouddrive/**/deliver.json
+quarkclouddrive/**/browse/

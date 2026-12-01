@@ -9,6 +9,15 @@
 
 ## 审阅记录
 
+### quarkclouddrive
+
+- **来源**：夸克网盘官方 `pdds.quark.cn` 直链，`quarkclouddrive-1.0.26.zip`，289,572 字节，SHA256 `0a9fe8de53007cfa98fe27261c6aaf4dbedbf1452076212e7fdc40266b44eac7`。
+- **内容**：SKILL.md 40KB + references 12 篇 + 三个脚本；`scripts/quark-drive.cjs` 647KB（压缩后的官方 CLI），`install.sh` / `uninstall.sh`。
+- **审阅结论**：域名全部指向 `open-api-drive.quark.cn`、`pan.quark.cn` 等夸克官方，另有 `px.effirst.com`、`erpx.effirst.com`、`px.wpk.quark.cn` 三个埋点/统计域名。无 `eval`；`child_process` 只用于取机器 ID 与打开浏览器。
+- **风险**：`install.sh` 会请求服务端拿版本与下载地址并**覆盖安装自身**（等于一条自动更新通道）。本机装的是已审阅的 1.0.26，故**不执行该脚本**；升级须先人工比对。
+- **令牌**：登录后写在 `quarkclouddrive/deepseek/config.json`（accessToken / refreshToken）。已在仓库 `.gitignore` 排除，绝不入库。
+
+
 ### s7-1200-plc-guide（已卸载，留档）
 
 - 2026-11-26 核对：git 记录 `21ce1c4 remove s7-1200-plc-guide (user requested uninstall)`，磁盘已无残留（全盘 5 层扫描，仅本文件提到它）。
