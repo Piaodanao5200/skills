@@ -2,9 +2,9 @@
 name: zw-summary
 display_name: ZW-视频总结
 display_name_en: ZW Video Summary
-description: 把视频或播客链接整理成一份结构完整的中文总结笔记。当用户给出 B站、YouTube、X/Twitter、抖音的视频链接或视频 ID，或小宇宙播客单集链接与 episode ID，并要求总结、整理、提炼、做笔记时使用。每份笔记包含元数据表、视频简介原文、一句话总览、按时间轴的分段详解、核心观点提炼、金句摘录，以及与公开资料的事实对照。典型用法：总结这个视频（附链接）、把这条视频整理成笔记、BV1xxxx 讲了什么、这期播客帮我提炼要点。多P合集与数小时长音频同样支持。
-description_zh: 给一个视频或播客链接，自动产出结构化的中文总结笔记。支持 B站、YouTube、X、抖音、小宇宙，也接受 BV 号、视频 ID、播客 episode ID。每份笔记含元数据、简介原文、一句话总览、时间轴分段详解、核心观点、金句摘录与事实对照；多P合集与数小时长音频同样支持。
-description_en: Turn a video or podcast link into a structured Chinese summary note. Works with Bilibili, YouTube, X, Douyin and Xiaoyuzhou, and also accepts BV ids, video ids or podcast episode ids. Each note includes metadata, the original description, a one-paragraph overview, a timeline-based breakdown, key takeaways, quotes, and a fact-check against public sources. Multi-part collections and multi-hour audio are supported.
+description: 把视频或播客链接整理成一份结构完整的中文总结笔记。当用户给出 B站、YouTube、X/Twitter、抖音的视频链接或视频 ID，或小宇宙播客单集链接与 episode ID，并要求总结、整理、提炼、做笔记时使用。搜集资料、调研、找参考样本、信息检索等任务只要涉及视频或社交平台源（B站/抖音/小红书/YouTube），也必须调用本技能按关键词采集完整详情（转写/字幕/关键帧），不许只用网页搜索取标题简介充数。每份笔记包含元数据表、视频简介原文、一句话总览、按时间轴的分段详解、核心观点提炼、金句摘录，以及与公开资料的事实对照。典型用法：总结这个视频（附链接）、把这条视频整理成笔记、BV1xxxx 讲了什么、这期播客帮我提炼要点。多P合集与数小时长音频同样支持。
+description_zh: 给一个视频或播客链接，自动产出结构化的中文总结笔记；搜集资料/调研/找参考样本/信息检索涉及视频或社交平台源时也调本技能采集完整详情。支持 B站、YouTube、X、抖音、小宇宙，也接受 BV 号、视频 ID、播客 episode ID。每份笔记含元数据、简介原文、一句话总览、时间轴分段详解、核心观点、金句摘录与事实对照；多P合集与数小时长音频同样支持。
+description_en: Turn a video or podcast link into a structured Chinese summary note; also use for research and reference gathering that involves video or social sources. Works with Bilibili, YouTube, X, Douyin and Xiaoyuzhou, and also accepts BV ids, video ids or podcast episode ids. Each note includes metadata, the original description, a one-paragraph overview, a timeline-based breakdown, key takeaways, quotes, and a fact-check against public sources. Multi-part collections and multi-hour audio are supported.
 version: 1.3.0
 author: 张伟
 icon: icons/logo.png
